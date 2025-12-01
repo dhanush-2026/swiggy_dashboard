@@ -57,8 +57,3 @@ The visualization helps decision-makers improve operational efficiency, optimize
 
 ---
 
-## 📥 How to Use
-
-1. Download the repository or clone it using:
-   ```bash
-   git clone <your-repo-link>
